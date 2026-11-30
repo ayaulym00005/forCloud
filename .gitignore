@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+render/
+cache/
+shots/
+*.blend1
+edit/output/
